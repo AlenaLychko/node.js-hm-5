@@ -1,0 +1,14 @@
+{
+  "name": "node.js-hm-4",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "alena",
+  "type": "commonjs",
+  "main": "index.js",
+
+  "scripts": {
+     "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
